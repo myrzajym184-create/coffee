@@ -1,0 +1,240 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+.conteiner {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 40px;
+}
+.shop {
+  display: flex;
+  gap: 30px;
+}
+
+a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 90%;
+}
+
+.usb {
+  display: flex;
+  border: none;
+  background: #2d635e;
+  border-radius: 3px;
+  padding: 8px 18px;
+  color: white;
+  font-size: 14px;
+}
+
+.drink {
+  display: flex;
+  margin-top: 90px;
+  align-content: center;
+  justify-content: space-between;
+}
+
+.lef {
+  position: relative;
+  /* right: 0; */
+
+  .naf {
+    position: absolute;
+    top: 0;
+    /* right: 0; */
+    /* margin-top: -; */
+
+    img {
+      margin-top: 59px;
+    }
+  }
+}
+
+.coffee {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h2 {
+  display: flex;
+  font-weight: 300;
+  font-family: sans-serif;
+  font-size: 30px;
+  line-height: 90%;
+  margin-top: 60px;
+
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 100%;
+}
+
+h1 {
+  display: flex;
+  margin-top: 50px;
+  font-weight: 300;
+  font-size: 40px;
+  line-height: 90%;
+  margin-top: 60px;
+
+  font-weight: 700;
+  font-size: 63px;
+  line-height: 100%;
+}
+
+.hero {
+  display: flex;
+  border: none;
+  background: #2d635e;
+  border-radius: 3px;
+  padding: 8px 18px;
+  color: white;
+  font-size: 14px;
+  margin-top: 30px;
+}
+
+.cof {
+  display: flex;
+  margin-top: 90px;
+  /* align-content: center; */
+  justify-content: space-between;
+  align-items: center;
+  .hool {
+    position: relative;
+    .pool {
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+  }
+  .gool {
+    h3 {
+      font-weight: 500;
+      font-size: 38px;
+      line-height: 100%;
+      letter-spacing: 0%;
+    }
+    p {
+      margin-top: 20px;
+      font-weight: 200;
+      font-size: 19px;
+      line-height: 36px;
+      letter-spacing: 0.1%;
+    }
+  }
+}
+
+.clor {
+  margin-top: 60px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  .clor1 {
+    h1 {
+      font-weight: 500;
+      font-size: 38px;
+      line-height: 100%;
+      letter-spacing: 0%;
+    }
+    p {
+      margin-top: 20px;
+      font-weight: 400;
+      font-size: 19px;
+      line-height: 36px;
+      letter-spacing: 0.1%;
+      color: #444a4a;
+    }
+    button {
+      margin-top: 20px;
+      padding: 20px 50px;
+      border: none;
+      border-radius: 10px;
+      font-weight: 400;
+      font-size: 20px;
+      line-height: 100%;
+      letter-spacing: 0%;
+      background: #2d635e;
+      color: white;
+    }
+  }
+  .clor2 {
+    position: relative;
+    .clor3 {
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+  }
+}
+
+#deer {
+  margin-top: 40px;
+  background: rgb(224, 224, 233);
+  padding: 30px;
+  .deer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    /* text-align: center; */
+    .deer2 {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      border-radius: 10px;
+      background: white;
+      padding: 5px 20px;
+      h1 {
+        font-weight: 500;
+        font-size: 28px;
+        line-height: 100%;
+        letter-spacing: 0%;
+      }
+      p {
+        margin-top: 20px;
+        font-weight: 400;
+        font-size: 19px;
+        line-height: 36px;
+        letter-spacing: 0.1%;
+        color: #444a4a;
+      }
+      button {
+        margin-top: 40px;
+        margin-bottom: 20px;
+        padding: 15px 80px;
+        border: none;
+        border-radius: 10px;
+        background: #2d635e;
+        color: white;
+      }
+    }
+  }
+}
+
+.like {
+  display: flex;
+  margin-top: 80px;
+  /* gap: 60px; */
+  align-items: center;
+  justify-content: space-around;
+}
+h2 {
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 45px;
+}
+p {
+  font-weight: 400;
+  font-size: 19px;
+  line-height: 36px;
+}
